@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario en HTML</title>
+</head>
+<body>
+<h1>Formulario de registro</h1>
+
+<form action="/registro" method="post">
+    <fieldset>
+        <legend>Datos personales</legend>
+
+        <p>
+            <label for="nombre">Nombre:</label>
+            <input id="nombre" name="nombre" type="text" required>
+        </p>
+
+        <p>
+            <label for="correo">Correo:</label>
+            <input id="correo" name="correo" type="email" required>
+        </p>
+
+        <p>
+            <label for="edad">Edad:</label>
+            <input id="edad" name="edad" type="number" min="0" max="120">
+        </p>
+
+        <p>
+            <label for="clave">Contraseña:</label>
+            <input id="clave" name="clave" type="password" required>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferencias</legend>
+
+        <p>
+            <label for="fecha">Fecha de inicio:</label>
+            <input id="fecha" name="fecha" type="date">
+        </p>
+
+        <p>
+            <label for="hora">Hora preferida:</label>
+            <input id="hora" name="hora" type="time">
+        </p>
+
+        <p>
+            <label>
+                <input name="acepta" type="checkbox" required>
+                Acepto términos
+            </label>
+        </p>
+
+        <p>
+            Modalidad:
+            <label><input type="radio" name="modalidad" value="presencial"> Presencial</label>
+            <label><input type="radio" name="modalidad" value="virtual"> Virtual</label>
+        </p>
+
+        <p>
+            <label for="grupo">Grupo:</label>
+            <select id="grupo" name="grupo">
+                <optgroup label="Mañana">
+                    <option value="m1">7:00</option>
+                    <option value="m2">9:00</option>
+                </optgroup>
+                <optgroup label="Tarde">
+                    <option value="t1">1:00</option>
+                    <option value="t2">3:00</option>
+                </optgroup>
+            </select>
+        </p>
+
+        <p>
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+            <label for="archivo">Adjuntar archivo:</label>
+            <input id="archivo" name="archivo" type="file">
+        </p>
+    </fieldset>
+
+    <p>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </p>
+</form>
+</body>
+</html>

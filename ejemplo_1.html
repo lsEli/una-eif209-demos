@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ejemplo sin estilos de etiquetas HTML5 comunes.">
+    <title>Semana 2 - HTML y HTML5</title>
+    <link rel="icon" href="favicon.ico">
+    <script>
+        // Ejemplo mínimo (no hace nada relevante)
+        console.log("Documento cargado");
+    </script>
+</head>
+
+<body>
+<header>
+    <h1>Programación IV</h1>
+    <p>
+        Semana 2: <strong>HTML y HTML5</strong> (etiquetas más utilizadas).
+        <small>Universidad Nacional de Costa Rica</small>
+    </p>
+
+    <nav>
+        <a href="#intro">Introducción</a> |
+        <a href="#contenido">Contenido</a> |
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <hr>
+</header>
+
+<main>
+    <section id="intro">
+        <h2>Introducción</h2>
+        <p>
+            HTML define la <em>estructura</em> del contenido. CSS define la apariencia.
+            JavaScript define la interacción.
+        </p>
+
+        <p>
+            Ejemplo de texto con <b>negrita visual</b>, <i>cursiva visual</i> y <u>subrayado</u>.
+        </p>
+
+        <p>
+            Notación: 2<sup>3</sup> = 8 y H<sub>2</sub>O.
+        </p>
+
+        <p>
+            Una línea con salto<br>
+            para casos donde el contenido lo requiere.
+        </p>
+
+        <p>
+            Resaltado con
+            <mark>mark</mark>
+            y una nota en <small>small</small>.
+        </p>
+    </section>
+
+    <section id="contenido">
+        <h2>Estructura del contenido</h2>
+
+        <article>
+            <h3>Artículo: Semántica</h3>
+            <p>
+                Un <strong>article</strong> es contenido autocontenido. Una <strong>section</strong> agrupa
+                contenido por tema.
+            </p>
+
+            <div>
+                <p>
+                    <span>Un span</span> es inline. Un div es un contenedor genérico sin semántica.
+                </p>
+            </div>
+
+            <p>
+                Ejemplo de código inline: <code>console.log("hola");</code>
+            </p>
+
+            <pre>
+&lt;h1&gt;Título&lt;/h1&gt;
+&lt;p&gt;Párrafo&lt;/p&gt;
+        </pre>
+
+            <p>
+                Para guardar: presione <kbd>Ctrl</kbd> + <kbd>S</kbd>.
+            </p>
+        </article>
+
+        <aside>
+            <h3>Nota lateral</h3>
+            <p>
+                Un <em>aside</em> contiene información complementaria (tips, referencias, enlaces relacionados).
+            </p>
+        </aside>
+
+        <hr>
+
+        <section>
+            <h3>Listas</h3>
+
+            <h4>Lista sin orden (ul)</h4>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h4>Lista ordenada (ol)</h4>
+            <ol>
+                <li>Estructura</li>
+                <li>Estilo</li>
+                <li>Interacción</li>
+            </ol>
+
+            <h4>Lista de definición (dl)</h4>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Lenguaje de marcado para estructura y semántica.</dd>
+                <dt>DOM</dt>
+                <dd>Modelo que el navegador construye a partir del HTML.</dd>
+            </dl>
+        </section>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>
+            Puede escribir al <a href="mailto:profesor@ejemplo.com">profesor</a> o visitar
+            <a href="https://www.una.ac.cr" target="_blank" rel="noopener noreferrer">la UNA</a>.
+        </p>
+
+        <p>
+            Publicado el
+            <time datetime="2026-01-15">15 de enero de 2026</time>
+            .
+        </p>
+    </section>
+
+    <details>
+        <summary>Ver explicación extendida</summary>
+        <p>
+            <strong>details/summary</strong> sirve para contenido desplegable (FAQs, definiciones, notas).
+        </p>
+    </details>
+
+    <p>Progreso del curso:</p>
+    <progress value="2" max="10"></progress>
+
+    <p>Capacidad del laboratorio (meter):</p>
+    <meter value="18" min="0" max="30"></meter>
+
+    <p>Canvas (requiere JS para dibujar):</p>
+    <canvas width="200" height="80">
+        Tu navegador no soporta canvas.
+    </canvas>
+</main>
+
+<footer>
+    <hr>
+    <p><small>© 2026. Universidad Nacional de Costa Rica.</small></p>
+</footer>
+</body>
+
+</html>
