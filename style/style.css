@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* Pruebas */
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+html {
+    background: brown;
+}
+
+body {
+    background: chocolate;
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 1fr 0.5fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas: "header header header header"
+    "ads main main aside"
+    "ads main main aside"
+    "extra extra extra aside"
+    "footer footer footer aside";
+}
+
+header {
+    background: darkmagenta;
+    grid-area: header;
+}
+
+main {
+    background: rebeccapurple;
+    grid-area: main;
+    min-width: 0;
+}
+
+aside {
+    background: darkslategray;
+    grid-area: aside;
+}
+
+footer {
+    background: indigo;
+    grid-area: footer;
+}
+
+#ads {
+    background: red;
+    grid-area: ads;
+}
+
+#cards {
+    background: darkgoldenrod;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    overflow-y: scroll;
+    max-height: 100vh;
+}
+
+.card {
+    background: dimgray;
+}
+
+#extra-content {
+    background: royalblue;
+    grid-area: extra;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: lime;
+}
+
+@media screen and (width <= 900px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto auto auto;
+        grid-template-areas: "header"
+        "ads"
+        "main"
+        "extra"
+        "aside"
+        "footer";
+    }
+
+    #cards {
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+}
